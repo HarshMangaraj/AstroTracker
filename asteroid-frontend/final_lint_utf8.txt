@@ -1,0 +1,11 @@
+﻿D:\iit-hackathon\asteroid-frontend\src\components\layout\Sidebar.tsx:14:5: 'ChevronRight' is defined but never used. [Error/@typescript-eslint/no-unused-vars]
+D:\iit-hackathon\asteroid-frontend\src\components\visualization\OrbitViewer.tsx:7:10: 'cn' is defined but never used. [Error/@typescript-eslint/no-unused-vars]
+D:\iit-hackathon\asteroid-frontend\src\components\visualization\OrbitViewer.tsx:117:22: 'parentSize' is defined but never used. [Error/@typescript-eslint/no-unused-vars]
+D:\iit-hackathon\asteroid-frontend\src\components\visualization\OrbitViewer.tsx:261:112: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`. [Error/react/no-unescaped-entities]
+D:\iit-hackathon\asteroid-frontend\src\components\visualization\OrbitViewer.tsx:261:134: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`. [Error/react/no-unescaped-entities]
+D:\iit-hackathon\asteroid-frontend\src\context\AuthContext.tsx:5:10: 'authApi' is defined but never used. [Error/@typescript-eslint/no-unused-vars]
+D:\iit-hackathon\asteroid-frontend\src\services\api.ts:23:22: Unexpected any. Specify a different type. [Error/@typescript-eslint/no-explicit-any]
+D:\iit-hackathon\asteroid-frontend\src\services\api.ts:24:19: Unexpected any. Specify a different type. [Error/@typescript-eslint/no-explicit-any]
+D:\iit-hackathon\asteroid-frontend\src\services\api.ts:26:36: Unexpected any. Specify a different type. [Error/@typescript-eslint/no-explicit-any]
+
+9 problems

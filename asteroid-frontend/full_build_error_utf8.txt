@@ -1,0 +1,91 @@
+﻿
+> asteroid-frontend@0.1.0 build
+> next build
+
+  Γû▓ Next.js 14.2.35
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+node.exe : Failed 
+to compile.
+At line:1 char:1
++ & "C:\Program File
+s\nodejs/node.exe" "
+C:\Users\ASUS\AppDat
+a\Roaming\n ...
++ ~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo  
+            : NotS  
+  pecified: (Fail   
+ ed to compile.:    
+String) [], Rem    
+oteException
+    + FullyQualifie 
+   dErrorId : Nati  
+  veCommandError
+ 
+
+./src/app/settings/p
+age.tsx:78:65
+Type error: Type 
+'AlertPreferences' 
+is not assignable 
+to type 
+'Record<string, 
+unknown>'.
+  Index signature 
+for type 'string' 
+is missing in type 
+'AlertPreferences'.
+
+[0m [90m 76 
+|[39m         setSa
+veStatus([32m'idle'
+[39m)[33m;[39m[0
+m
+[0m [90m 77 
+|[39m         
+[36mtry[39m {[0m
+[0m[31m[1m>[22m
+[39m[90m 78 |[39m 
+            
+[36mconst[39m 
+resp [33m=[39m 
+[36mawait[39m auth
+Api[33m.[39mupdate
+AlertPreferences({ a
+lertPreferences[33m
+:[39m preferences 
+})[33m;[39m[0m
+[0m [90m    
+|[39m              
+                    
+                    
+           [31m[1m
+^[22m[39m[0m
+[0m [90m 79 
+|[39m             
+[36mif[39m (resp[
+33m.[39mdata[33m.
+[39msuccess) {[0m
+[0m [90m 80 
+|[39m              
+   setSaveStatus([3
+2m'success'[39m)[3
+3m;[39m[0m
+[0m [90m 81 
+|[39m              
+   setTimeout(() 
+[33m=>[39m setSave
+Status([32m'idle'[
+39m)[33m,[39m [35
+m3000[39m)[33m;[3
+9m[0m
+Next.js build 
+worker exited with 
+code: 1 and signal: 
+null
